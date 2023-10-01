@@ -7,7 +7,7 @@
 ```
 java -jar brain2doc.jar \
 --src /Java/brain2doc-src/realworld-main/apps/api/src/app/controllers \
---resource javascript \
+--resource js \
 --gen review \
 --dest C:/tmp/output
 --model gpt-3.5-turbo

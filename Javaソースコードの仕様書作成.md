@@ -1,4 +1,5 @@
 - Javaの仕様書を生成する
+- ディレクトリ/Java/brain2doc-src/jackson-core-2.16/src/main/java/com/fasterxml/jackson/core/base配下のコードを一括処理する
 - モデルはgpt-3.5-turboを使用する
 - トークンリミットを超えた場合は、ファイルを自動分割してAPIを呼び出す
 

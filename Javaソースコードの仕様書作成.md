@@ -15,6 +15,7 @@ java -jar brain2doc.jar \
 ```
 
 # コンソール表示
+
 ```
 ### PROMPT CONTENT (without source)
 [命令書]
@@ -39,10 +40,8 @@ GeneratorBase.java,SUCCESS,74
 package-info.java,SUCCESS,56
 ParserBase.java,SUCCESS,95
 ParserBase.java,SUCCESS,74
-ParserBase.java,SUCCESS,37
 ParserBase.java,SUCCESS,39
 ParserMinimalBase.java,SUCCESS,86
-ParserMinimalBase.java,SUCCESS,77
 ```
 
 # 生成されたマークダウン

@@ -1,4 +1,5 @@
 - JavaScriptコードのレビュー・改善提案を生成する
+- ディレクトリ/Java/brain2doc-src/realworld-main/apps/api/src/app/controllers配下のコードを一括処理する
 - モデルはgpt-3.5-turboを使用する
 - トークンリミットを超えた場合は、ファイルを自動分割してAPIを呼び出す
 

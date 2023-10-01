@@ -2,7 +2,7 @@
 - モデルはgpt-3.5-turboを使用する
 - トークンリミットを超えた場合は、ファイルを自動分割してAPIを呼び出す
 
-### 投入したコマンド
+# 投入したコマンド
 
 ```
 java -jar brain2doc.jar \
@@ -14,13 +14,8 @@ java -jar brain2doc.jar \
 --auto-split
 ```
 
-### コンソール表示
-##############################
-#                            #
-#    Welcome to Brain2doc    #
-#                            #
-##############################
-
+# コンソール表示
+```
 ### PROMPT CONTENT (without source)
 [命令書]
  あなたは『プロのエンジニア』です。
@@ -48,8 +43,9 @@ ParserBase.java,SUCCESS,37
 ParserBase.java,SUCCESS,39
 ParserMinimalBase.java,SUCCESS,86
 ParserMinimalBase.java,SUCCESS,77
+```
 
-### 生成されたマークダウン
+# 生成されたマークダウン
 ## com.fasterxml.jackson.core.base.**GeneratorBase**
 
 ファイルリンク: file:///D:/Java/brain2doc-src/jackson-core-2.16/src/main/java/com/fasterxml/jackson/core/base/GeneratorBase.java

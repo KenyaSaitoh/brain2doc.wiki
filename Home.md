@@ -26,7 +26,7 @@
 ## 主な使い方
 
 - [Javaソースコードから仕様書を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/Java%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E4%BB%95%E6%A7%98%E6%9B%B8%E4%BD%9C%E6%88%90)
-- [Pythoソースコードからサマリーを作成する場合]()
+- [Pythoソースコードからサマリーを作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/Python%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC%E4%BD%9C%E6%88%90)
 - [JavaScriptソースコードからレビュー結果・改善提案を作成する場合]()
 
 ## パラメータの指定方法（ヘルプの表示と同内容）

@@ -34,11 +34,16 @@
 - [02. Pythoソースコードからサマリーを作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/02.-Python%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC%E4%BD%9C%E6%88%90)
 - [03. JavaScriptソースコードからレビュー結果・改善提案を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/03.-JavaScript%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%83%BB%E6%94%B9%E5%96%84%E6%8F%90%E6%A1%88%E4%BD%9C%E6%88%90)
 
-# ツールの起動方法
+# 本ツールの起動方法
 
+本ツールは以下のように起動します。
+
+```
 java -jar brain2doc.jar パラメータ
+```
 
 パラメータの指定方法
+
 ```
 --help
     パラメータの指定方法を表示する

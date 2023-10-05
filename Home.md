@@ -28,12 +28,6 @@
 - 言語はデフォルトでは日本語ですが、英語にも対応しています。
 - 本ツールを動作させるには、Java 11以上の環境が必要です。
 
-# 主な使い方
-
-- [01. Javaソースコードから仕様書を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/01.-Java%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E4%BB%95%E6%A7%98%E6%9B%B8%E4%BD%9C%E6%88%90)
-- [02. Pythoソースコードからサマリーを作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/02.-Python%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC%E4%BD%9C%E6%88%90)
-- [03. JavaScriptソースコードからレビュー結果・改善提案を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/03.-JavaScript%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%83%BB%E6%94%B9%E5%96%84%E6%8F%90%E6%A1%88%E4%BD%9C%E6%88%90)
-
 # 本ツールの起動方法
 
 本ツールは、ダウンロードした"brain2doc.jar"を任意の場所に配置し、Javaランタイムによって以下のように起動します。
@@ -131,3 +125,9 @@ java -jar brain2doc.jar パラメータ
     このオプションを指定すると、1回のAPI呼び出しがトークンリミットに達した場合に、自動的に適切なサイズに分割して再送するモードに切り替わる
     指定がなかった場合は当該ソースをスキップする
 ```
+
+# 具体的な使用サンプル
+
+- [01. Javaソースコードから仕様書を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/01.-Java%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E4%BB%95%E6%A7%98%E6%9B%B8%E4%BD%9C%E6%88%90)
+- [02. Pythoソースコードからサマリーを作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/02.-Python%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B5%E3%83%9E%E3%83%AA%E3%83%BC%E4%BD%9C%E6%88%90)
+- [03. JavaScriptソースコードからレビュー結果・改善提案を作成する場合](https://github.com/KenyaSaitoh/brain2doc/wiki/03.-JavaScript%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%83%BB%E6%94%B9%E5%96%84%E6%8F%90%E6%A1%88%E4%BD%9C%E6%88%90)

@@ -33,7 +33,7 @@
 本ツールは、ダウンロードした"brain2doc.jar"を任意の場所に配置し、Javaランタイムによって以下のように起動します。
 
 ```
-java -jar brain2doc.jar パラメータ
+java -jar <任意の場所>/brain2doc.jar パラメータ
 ```
 
 パラメータの指定方法は、以下のとおりです。
